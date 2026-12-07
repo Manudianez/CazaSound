@@ -9,6 +9,9 @@
 
 <p align="center">🇪🇸 <a href="#español">Español</a> · 🇬🇧 <a href="#english">English</a></p>
 
+> **Versión 1.0 (beta)** · Si algo no funciona en tu Mac, abre un aviso en la pestaña [**Issues**](https://github.com/Manudianez/CazaSound/issues) y lo arreglaremos.
+> *Version 1.0 (beta) · If something doesn't work on your Mac, please open an [Issue](https://github.com/Manudianez/CazaSound/issues).*
+
 ---
 
 ## Español
