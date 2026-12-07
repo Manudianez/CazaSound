@@ -25,6 +25,8 @@ Con **un solo clic** en el Dock, CazaSound:
 4. 🎵 Te pregunta **dónde quieres escucharla** y abre la canción ya buscada en:
    **Amazon Music · Spotify · Apple Music · YouTube Music · Deezer · Tidal · SoundCloud**
 
+> 💡 **Mientras escucha verás el logo de Shazam flotando en la pantalla.** Es la función de reconocimiento de música de Apple que CazaSound usa por dentro. Es totalmente normal.
+
 ### ¿Por qué existe?
 Shazam te dice qué canción suena, pero solo te lleva a Apple Music o Spotify. CazaSound nació para llevar la canción **directamente a Amazon Music**, y de paso a cualquier otro servicio, parando o silenciando lo que estabas escuchando.
 
@@ -68,7 +70,7 @@ Al principio del texto de AppleScript puedes cambiar:
 ### Preguntas frecuentes
 - **No reconoce la canción:** sube el volumen, o vuelve a pulsar cuando la música se oiga más clara (si alguien habla encima, cuesta más). Con auriculares puede que el micrófono no la oiga.
 - **¿Hace falta tener Atajos abierto?** No. Basta con el botón del Dock. Solo no borres el atajo dentro de la app Atajos.
-- **Al usarlo aparece el logo de Shazam:** es normal. Es el propio Mac indicando que está escuchando.
+- **Al usarlo aparece el logo de Shazam:** es normal. Es la función de reconocimiento de música de Apple (Shazam) que CazaSound usa por dentro. Ese dibujo lo pone el Mac y no se puede cambiar.
 
 ### Privacidad
 CazaSound no recoge ni envía ningún dato. El reconocimiento lo hace el propio macOS y el resultado solo se usa para abrir la búsqueda en el servicio que elijas.
@@ -84,6 +86,8 @@ With **one click** in the Dock, CazaSound:
 2. ⏸️ **Pauses YouTube** in Safari.
 3. 🔇 **Mutes live streams** in other Safari tabs **without stopping them**.
 4. 🎵 Asks **where you want to listen** and opens the song search in **Amazon Music, Spotify, Apple Music, YouTube Music, Deezer, Tidal or SoundCloud**.
+
+> 💡 **While listening you will see the Shazam logo floating on screen.** That is Apple's music recognition feature, which CazaSound uses behind the scenes. It is completely normal.
 
 ### Install
 1. In the **Shortcuts** app, create a shortcut called **CazaSound** with 3 actions: **Recognize Music** → **Text** (insert the *Title* and *Artist* variables separated by a space) → **Run AppleScript**.
