@@ -34,7 +34,17 @@ Shazam te dice qué canción suena, pero solo te lleva a Apple Music o Spotify. 
 - Un Mac con **macOS** y la app **Atajos** (viene instalada).
 - **Safari**, solo si quieres que pause YouTube o silencie directos.
 
+### ⚡ Instalación en 1 clic (recomendada)
+1. Abre este enlace en tu Mac: 👉 **[Añadir CazaSound a Atajos](https://www.icloud.com/shortcuts/68d598e704a347798c3f65ce1a1bfa2d)**
+2. Pulsa **Obtener atajo** y después **Añadir atajo**.
+3. Si el Mac te lo pide, activa en la app **Atajos → Ajustes → Avanzado → Permitir la ejecución de scripts**. CazaSound lo necesita porque usa un AppleScript por dentro.
+4. Ponlo en el Dock: abre el atajo en Atajos y ve al menú **Archivo → Añadir al Dock**.
+
+¡Listo! Si quieres que pause YouTube o ponerle el icono del tornado, sigue los pasos **3** y **4** de la instalación manual de aquí abajo.
+> 🌍 Viene configurado con Amazon Music de España (`music.amazon.es`). Si vives en otro país, mira la sección **Ajustes**.
+
 ### Instalación (unos 5 minutos)
+*Instalación manual, si prefieres montarlo tú mismo.*
 
 **1. Crea el atajo**
 1. Abre la app **Atajos** y pulsa **+** para crear un atajo nuevo. Llámalo **CazaSound**.
@@ -89,7 +99,14 @@ With **one click** in the Dock, CazaSound:
 
 > 💡 **While listening you will see the Shazam logo floating on screen.** That is Apple's music recognition feature, which CazaSound uses behind the scenes. It is completely normal.
 
+### ⚡ 1-click install (recommended)
+1. Open this link on your Mac: 👉 **[Add CazaSound to Shortcuts](https://www.icloud.com/shortcuts/68d598e704a347798c3f65ce1a1bfa2d)**
+2. Click **Get Shortcut**, then **Add Shortcut**.
+3. If asked, enable **Shortcuts → Settings → Advanced → Allow Running Scripts** (CazaSound uses an AppleScript inside).
+4. **File → Add to Dock**. Optional steps 4 and 5 below still apply. It comes set to Amazon Music Spain (`music.amazon.es`); see **Settings** to change it.
+
 ### Install
+*Manual install.*
 1. In the **Shortcuts** app, create a shortcut called **CazaSound** with 3 actions: **Recognize Music** → **Text** (insert the *Title* and *Artist* variables separated by a space) → **Run AppleScript**.
 2. Paste the whole content of [`CazaSound.applescript`](CazaSound.applescript) into the Run AppleScript box and press the 🔨 button.
 3. **File → Add to Dock**.
